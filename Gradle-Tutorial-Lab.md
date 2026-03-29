@@ -22,7 +22,9 @@ Link: https://github.com/CSC8545-Spring2026-Org/Gradle-Lab-sp26-CalebMagoola
 * I think this is the first mention of Groovy and from what I recalled you said to avoid Groovy. I installed this project using Kotlin
 * The build was pretty simple and the downloaded cache was a one time thing. I like that it was built with version control in mind.
 ### Step 4: Understanding the Project Structure
-* 
+* I now understand the structure more, that there is a root directory (tutorial) and some series of subprojects (our only one right now is "app"). 
+* There is one settings file but one build.gradle.kts file per subproject
+* I think I appreciate how modular this set up is, where projects represent distinct architectural elements like an app, a library, or a plugin. I'm not fully sure if I know how to visualize that but I like it in theory at least.
 ### Step 5: Viewing Files in an IDE
 * 
 ### Step 6: Understanding the Settings File
