@@ -15,10 +15,12 @@ Link: https://github.com/CSC8545-Spring2026-Org/Gradle-Lab-sp26-CalebMagoola
 * With the help of claude I was able to update my java home to a more general space, reload, and verify the install
 ### Step 1: Initialize Project
 * This step was really self explanatory. Navigated to this repo and created a tutorial folder and built a default gradle project in here
+* From what I had read on their site, now that there is a gradlew and gradlew.bat folder I wouldn't need gradle to continue working on this project
 ### Step 2: Understanding the Wrapper
-* 
+* Further background and this confirms again what I had understood, that gradle should be evoked via the wrapper to maintain consistency across OS and versions and teams.
 ### Step 3: Invoking the Wrapper
-* 
+* I think this is the first mention of Groovy and from what I recalled you said to avoid Groovy. I installed this project using Kotlin
+* The build was pretty simple and the downloaded cache was a one time thing. I like that it was built with version control in mind.
 ### Step 4: Understanding the Project Structure
 * 
 ### Step 5: Viewing Files in an IDE
