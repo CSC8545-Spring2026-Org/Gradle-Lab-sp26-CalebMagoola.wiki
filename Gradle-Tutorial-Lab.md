@@ -29,9 +29,10 @@ Link: https://github.com/CSC8545-Spring2026-Org/Gradle-Lab-sp26-CalebMagoola
 * I'm proud of myself for figuring out how to link an existing gradle project with version control applied now! It felt rather intuitive
 * Opening the settings file required a text editor or a plugin within eclipse and I didn't want to get IntelliJ so I'm just going to use the text editor for now
 ### Step 6: Understanding the Settings File
-* 
+* Clarifies how the settings file tracks all the subprojects
 ### Step 7: Understanding the Build Script
-*
+* Each subproject as stated above gets its own build script
+* Part of me wonders if the primary advantage of this is being able to individually build and package elements as necessary in a production environment but I also wonder how redudant and messy having N many build scripts is in actuality.
 
 ## Gradle Article, and Gradle vs Maven Comparison
 * 
