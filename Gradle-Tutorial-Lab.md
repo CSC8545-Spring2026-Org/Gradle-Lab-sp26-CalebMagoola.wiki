@@ -26,7 +26,8 @@ Link: https://github.com/CSC8545-Spring2026-Org/Gradle-Lab-sp26-CalebMagoola
 * There is one settings file but one build.gradle.kts file per subproject
 * I think I appreciate how modular this set up is, where projects represent distinct architectural elements like an app, a library, or a plugin. I'm not fully sure if I know how to visualize that but I like it in theory at least.
 ### Step 5: Viewing Files in an IDE
-* 
+* I'm proud of myself for figuring out how to link an existing gradle project with version control applied now! It felt rather intuitive
+* Opening the settings file required a text editor or a plugin within eclipse and I didn't want to get IntelliJ so I'm just going to use the text editor for now
 ### Step 6: Understanding the Settings File
 * 
 ### Step 7: Understanding the Build Script
