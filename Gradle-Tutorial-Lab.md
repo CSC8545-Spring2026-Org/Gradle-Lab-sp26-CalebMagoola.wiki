@@ -35,4 +35,15 @@ Link: https://github.com/CSC8545-Spring2026-Org/Gradle-Lab-sp26-CalebMagoola
 * Part of me wonders if the primary advantage of this is being able to individually build and package elements as necessary in a production environment but I also wonder how redudant and messy having N many build scripts is in actuality.
 
 ## Gradle Article, and Gradle vs Maven Comparison
-* 
+1. Similarities
+* Both use convention over configuration
+* Both can cache dependencies locally and download them in parallel
+* Both are also able to resolve dependencies from configurable repos (not sure what this means)
+2. Gradle
+* Flexibility/Extensibility is a plus but requires a responsible user
+* Gradle is faster than maven (incrementality, build cache, and gradle daemon), but may sacrifice storage to do so if I understand correctly
+* Customizable dependency selection and substitution rules that can be applied project-wide
+3. Maven
+* Easier to understand and less complex, however makes it harder to use in automation and customization
+* Maven has existed for about 6 years longer and is better supported via IDEs, but many use the command line to execute a build anyways
+* You can override a dependency but only by version
